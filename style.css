@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fdfdfd;
+  color: #b95da2f5;
+  line-height: 2;
+  padding: 70px;
+}
+
+header {
+  background-color: #a7356a;
+  padding: 15px;
+  text-align: center;
+}
+
+header a {
+  color: rgb(243, 227, 238);
+  margin: 0 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+header a:hover {
+  text-decoration: underline;
+}
+
+div {
+  margin-top:50px;
+}
+
+h1, h2, h3, h4 {
+  color: rgb(218, 98, 148);
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+table, th, td {
+  border: 2px solid #ff97d0;
+}
+
+th {
+  background-color: #bd6578;
+  color: white;
+  padding: 10px;
+}
+
+td {
+  padding: 20px;
+}
+
+form {
+  margin-top: 30px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 20px;
+  margin-top: 5px;
+  margin-bottom: 20px;
+  border: 2px solid #f3f0eb00b7;
+  border-radius: 10px;
+}
+
+input[type="submit"] {
+  background-color: #cc708c;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background-color: #cf1c99;
+}
+footer {
+  background-color: #e98aec;
+  color: rgba(237, 244, 247, 0.932);
+  padding: 50px;
+  margin-top: 70px;
+  text-align: center;
+}
+
+footer h4 {
+  margin-top: 10px;
+  font-size: 20px;
+  color: #0f050ef1;
+}
